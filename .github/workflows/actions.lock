@@ -12,13 +12,13 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'aquaproj/aqua-installer@v4.1.2'
-        - 'aws-actions/configure-aws-credentials@v6.3.1'
+        - 'aws-actions/configure-aws-credentials@v6.3.2'
         - 'suzuki-shunsuke/tfaction@v2.3.5'
     '.github/workflows/wc-terraform-pull-request.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'aquaproj/aqua-installer@v4.1.2'
-        - 'aws-actions/configure-aws-credentials@v6.3.1'
+        - 'aws-actions/configure-aws-credentials@v6.3.2'
         - 'dorny/paths-filter@v4.0.3'
         - 'suzuki-shunsuke/tfaction@v2.3.5'
 dependencies:
@@ -37,9 +37,9 @@ dependencies:
         commit: 'sha1-b8be739961814ee66b9e0d505f4d5de0d2eff047'
         owner_id: 95116411
         repo_id: 400140776
-    'aws-actions/configure-aws-credentials@v6.3.1':
-        ref: 'v6.3.1'
-        commit: 'sha1-45666896f5d8e0f10ae255413f3a4cdd03bdc8f5'
+    'aws-actions/configure-aws-credentials@v6.3.2':
+        ref: 'v6.3.2'
+        commit: 'sha1-dc15517bef6b1d2dbba9c6871a971c61ecfbc08e'
         owner_id: 57468012
         repo_id: 220391287
     'dorny/paths-filter@v4.0.3':
