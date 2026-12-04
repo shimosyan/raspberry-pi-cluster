@@ -86,7 +86,7 @@ jobs:
           action: setup
           github_token: ${{ steps.app-token.outputs.token }}
 
-      - uses: aws-actions/configure-aws-credentials@v6.3.1
+      - uses: aws-actions/configure-aws-credentials@v6.3.2
         if: steps.setup.outputs.aws_assume_role_arn != ''
         with:
           role-to-assume: ${{ steps.setup.outputs.aws_assume_role_arn }}
