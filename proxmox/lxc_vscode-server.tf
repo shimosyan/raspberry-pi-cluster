@@ -10,8 +10,8 @@ resource "proxmox_lxc" "vscode-server" {
   ostype       = "ubuntu"
   unprivileged = false # NFS のマウントで必要
   onboot       = true
-  cores        = 3
-  memory       = 6144
+  cores        = 2
+  memory       = 4096
   swap         = 0
   password     = var.root_pw
   start        = true # Ansible でスクリプトを実行するために起動が必要
