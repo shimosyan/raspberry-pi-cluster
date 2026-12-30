@@ -13,14 +13,14 @@ workflows:
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
         - 'aws-actions/configure-aws-credentials@v6.3.3'
-        - 'suzuki-shunsuke/tfaction@v2.3.5'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/wc-terraform-pull-request.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
         - 'aws-actions/configure-aws-credentials@v6.3.3'
         - 'dorny/paths-filter@v4.0.3'
-        - 'suzuki-shunsuke/tfaction@v2.3.5'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -47,8 +47,8 @@ dependencies:
         commit: 'sha1-ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d'
         owner_id: 1588572
         repo_id: 265601040
-    'suzuki-shunsuke/tfaction@v2.3.5':
-        ref: 'v2.3.5'
-        commit: 'sha1-7e6ae7e4e2aa17f869f970f7fec8aa4b9de19138'
+    'suzuki-shunsuke/tfaction@v2.5.0':
+        ref: 'v2.5.0'
+        commit: 'sha1-a6196ea0add9fdc48bbebb5cb11537da5afcd94d'
         owner_id: 13323303
         repo_id: 448888766
