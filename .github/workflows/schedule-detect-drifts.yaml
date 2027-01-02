@@ -14,5 +14,5 @@ permissions:
 
 jobs:
   detect-drift:
-    uses: shimosyan/.github/.github/workflows/wc-schedule-detect-drifts.yaml@c448a26e62eb3799def0bf0c10769668c7642eac # main
+    uses: shimosyan/.github/.github/workflows/wc-schedule-detect-drifts.yaml@f133a432dbc469198dde6692bfcce22830aab8eb # main
     secrets: inherit
